@@ -1,0 +1,23 @@
+# ERP Operate — runtime dependencies
+# Tested on Python 3.11 (Windows). Install with:
+#   pip install -r requirements.txt
+
+streamlit==1.38.0
+pandas==2.2.2
+numpy==1.26.4
+plotly==5.23.0
+
+# Oracle release scraping (docs.oracle.com)
+requests==2.32.3
+beautifulsoup4==4.12.3
+openpyxl==3.1.5
+
+# Office document generation (used by reporting/export helpers)
+python-pptx==1.0.2
+python-docx==1.1.2
+
+# Secure credential storage (Windows Credential Manager on the ODI VM)
+keyring==25.2.1
+
+# Dev / test
+pytest==8.3.2

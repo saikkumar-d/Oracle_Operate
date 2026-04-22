@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# SQLite databases (generated at runtime)
+*.db
+
+# Office temp/lock files
+~$*
+
+# Generated image exports
+pitch_deck_pages/
+pitch_deck_v2_pages/
+sli_deck_pages/
+template_pages/
+
+# Temp debug/inspect output
+**/oac_debug/
+**/oac_inspect/
+**/UsersSAIKKU*/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+.gstack/
